@@ -1,7 +1,7 @@
 #include <stdio.h>
 
 int main() {
-	printf("Hello, World!\n");
+	printf("Please stop talking.\n");
 	return 0;
 }
 
